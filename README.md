@@ -7,6 +7,6 @@ A simple web project for students to find part-time jobs.
 -CSS
 -JavaScript
 
-## Authior
+## Author
 Verona Ademaj
-Univerdity of Mitrovica
+University of Mitrovica
